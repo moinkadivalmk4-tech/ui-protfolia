@@ -1,0 +1,19 @@
+{
+  "name": "ui-protfolia",
+  "version": "1.0.0",
+  "description": "My Protfolio Web site",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/moinkadivalmk4-tech/ui-protfolia.git"
+  },
+  "author": "Kadival Moin",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/moinkadivalmk4-tech/ui-protfolia/issues"
+  },
+  "homepage": "https://github.com/moinkadivalmk4-tech/ui-protfolia#readme"
+}
